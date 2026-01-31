@@ -1,0 +1,209 @@
+/* 
+Chavuma Teacher Log Book Custom Styles
+Color Scheme: Black (#000000), Grey (#808080), White (#FFFFFF)
+*/
+
+:root {
+    --primary: #000000;
+    --secondary: #808080;
+    --light: #F8F9FA;
+    --white: #FFFFFF;
+}
+
+/* Ministry Header Styles */
+.ministry-header {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 3px solid var(--secondary);
+}
+
+.ministry-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 0;
+}
+
+.school-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 8px 0 0 0;
+}
+
+/* Navigation */
+.navbar-primary {
+    background-color: var(--primary) !important;
+}
+
+.navbar-secondary {
+    background-color: var(--secondary) !important;
+}
+
+/* Cards */
+.card-primary {
+    border-top: 4px solid var(--primary);
+}
+
+.card-secondary {
+    border-top: 4px solid var(--secondary);
+}
+
+/* Buttons */
+.btn-primary-custom {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--white);
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--white);
+}
+
+.btn-secondary-custom {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--white);
+}
+
+.btn-secondary-custom:hover {
+    background-color: #666666;
+    border-color: #666666;
+    color: var(--white);
+}
+
+/* Status Badges */
+.badge-ontime {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.badge-late {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.badge-verylate {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+/* Time Indicators */
+.time-indicator {
+    background-color: #e9f7fe;
+    border-left: 4px solid #3498db;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+/* Tables */
+.table-custom th {
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+}
+
+.table-custom tbody tr:hover {
+    background-color: var(--light);
+}
+
+/* Alerts */
+.alert-info-custom {
+    background-color: #e9f7fe;
+    border-color: #3498db;
+    color: #004085;
+}
+
+.alert-warning-custom {
+    background-color: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+}
+
+/* Footer */
+.footer-custom {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Login Pages */
+.login-container-custom {
+    max-width: 450px;
+    margin: 50px auto;
+    background: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-top: 5px solid var(--primary);
+}
+
+/* Dashboard Widgets */
+.stat-card-custom {
+    background: var(--white);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border-top: 4px solid var(--primary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .ministry-title {
+        font-size: 0.9rem;
+    }
+    
+    .school-title {
+        font-size: 1.2rem;
+    }
+    
+    .login-container-custom {
+        margin: 20px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar, .footer-custom, .btn {
+        display: none !important;
+    }
+    
+    .card {
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Dark mode consideration (if needed in future) */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121212;
+        color: #ffffff;
+    }
+    
+    .card, .stat-card-custom {
+        background-color: #1e1e1e;
+        color: #ffffff;
+    }
+}

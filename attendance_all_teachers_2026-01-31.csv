@@ -1,0 +1,17 @@
+"Ministry of Education - Chavuma Day Secondary School"
+"Teacher Attendance Report"
+"Period: January 1, 2026 to January 31, 2026"
+"Generated: January 31, 2026 10:24 PM"
+
+Date,Teacher,Username,"Login Time","Logout Time",Status,Hours,Day
+2026-01-31,"John Banda",teacher1,"07:02 PM","07:03 PM","Very Late","0.02 hrs",Saturday
+2026-01-31,"Richard Chileya",Richard,"07:19 PM","08:18 PM","Very Late","0.98 hrs",Saturday
+2026-01-31,"System Administrator",admin,"06:51 PM","07:01 PM","Very Late","0.17 hrs",Saturday
+2026-01-30,"John Banda",teacher1,"06:50 PM","01:50 AM","On Time","7.00 hrs",Friday
+2026-01-30,"Mary Mwewa",teacher2,"06:50 PM","01:50 AM",Late,"6.50 hrs",Friday
+
+SUMMARY
+"Total Records:",4
+"On Time:",1
+Late:,1
+"Very Late:",2

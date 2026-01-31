@@ -1,0 +1,38 @@
+# Prevent directory listing
+Options -Indexes
+
+# Security headers
+Header set X-Content-Type-Options "nosniff"
+Header set X-Frame-Options "SAMEORIGIN"
+Header set X-XSS-Protection "1; mode=block"
+
+# Rewrite engine
+RewriteEngine On
+
+# Redirect to teacher_login if accessing root
+RewriteRule ^$ teacher_login.php [L]
+
+# Protect config files
+<FilesMatch "^(config|db_connection|session_manager)\.php$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Protect database setup file
+<Files "database_setup.sql">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Prevent access to backup directory
+RedirectMatch 403 ^/backups/.*$
+
+# Custom error pages
+ErrorDocument 403 /teacher_login.php
+ErrorDocument 404 /teacher_login.php
+ErrorDocument 500 /teacher_login.php
+
+# Security: Disable PHP execution in uploads directory
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
